@@ -1,0 +1,29 @@
+body {
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: #22b30e;
+  border: 1px solid #0a0202;
+  height: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: end;
+  padding: 0px 10px;
+}
+
+.navbar-list {
+  margin: 0;
+  display: flex;
+}
+
+.navbar-list li {
+  list-style-type: none;
+  margin: 0 5px;
+}
+
+.navbar-item {
+  text-decoration: none;
+  color: #6a14f3;
+
+}
